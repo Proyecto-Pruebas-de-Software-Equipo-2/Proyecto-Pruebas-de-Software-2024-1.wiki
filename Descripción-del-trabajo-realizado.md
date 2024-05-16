@@ -4,3 +4,4 @@ A la fecha 16/05/2024, el proyecto posee las capacidades de CRUD en los producto
 
 # Dependencia entre la herramienta de testing y la aplicación
 
+La capacidad de Cypress para interactuar con la aplicación y validar su comportamiento depende de la identificación precisa de los elementos de la interfaz de usuario. Esta identificación se realiza utilizando selectores como CSS, basados en sus atributos como por ejemplo elegir un elemento por su ID, por su texto, entre otros. Esto permite a Cypress realizar acciones específicas y verificar el estado de la aplicación durante la ejecución de las pruebas. Por lo tanto, la forma en que se escriben las pruebas con Cypress está intrínsecamente ligada a la estructura del código y el comportamiento de la aplicación que estamos probando.
