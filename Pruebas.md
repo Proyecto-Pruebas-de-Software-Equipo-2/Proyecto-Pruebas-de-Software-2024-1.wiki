@@ -51,4 +51,51 @@ Es importante destacar que cuando una prueba falla en Cypress y se realizan modi
 - **Resultado esperado:** Se debe mostrar un mensaje de éxito indicando que el producto fue eliminado exitosamente.
 - **Salida esperada:** "Producto eliminado exitosamente".
 
+En esta oportunidad los casos de prueba que alcanzaron a ser probados fueron los siguientes: 
+
+**Caso de prueba 8: Agregar un nuevo producto** 
+
+- Descripción: Verifica que el sistema permita a los administradores agregar un nuevo producto al catálogo, independientemente de las características específicas del producto.
+- Requerimiento: RF4 
+- Precondición:  ~~El  administrador  debe  estar  logueado  en  el  sistema  con  permisos  de administración de productos~~.
+- Entradas: 
+  - Nombre del producto: (debe ser un nombre válido y descriptivo del producto)
+  - Descripción del producto: (debe ser una descripción clara y completa del producto)
+  - Categoría  del  producto:  (debe  seleccionarse  una  categoría  válida  del  catálogo  de categorías) 
+  - Tipo:  (debe  indicar si es femenino o masculino, de niño, etc.) 
+  - Precio del producto: (debe ser un valor numérico positivo)
+  - ~~Imágenes del producto: (debe ingresarse al menos una imagen en alta resolución)~~
+  - Talla del producto 
+  - Cantidad en inventario: (debe ser un valor numérico positivo)
+- Salidas: “Producto agregado exitosamente” 
+- Resultado esperado:  El nuevo producto debe aparecer en el catálogo de productos en línea con la información ingresada. 
+
+**Caso de prueba 9: Editar un producto existente** 
+
+- Descripción: Verifica que el sistema permita a los administradores editar la información de un producto existente en el catálogo, independientemente de las modificaciones que se realicen.
+- Requerimiento: RF4 
+- Precondición:  El  administrador  debe  estar  logueado  en  el  sistema  con  permisos  de administración de productos 
+- Entradas: 
+  - Nombre del producto: (se puede modificar el nombre del producto)
+  - Descripción del producto: (se puede modificar la descripción del producto)
+  - Categoría del producto: (se puede modificar la categoría del producto)
+  - Tipo del producto: (se puede modificar)
+  - Precio del producto: (se puede modificar el precio del producto)
+  - ~~Imágenes  del  producto:  (se  pueden  agregar,  eliminar  o  reemplazar  imágenes  del producto)~~
+  - Cantidad en inventario: (se puede modificar la cantidad en inventario del producto)
+- Salidas: “Producto actualizado exitosamente”
+- Resultados esperados: La información del producto se actualiza correctamente en la base de datos  de  inventario  y  el  catálogo  de  productos  en  línea  se  actualiza  con  la  información modificada. 
+
+**Caso de prueba 10: Eliminar un producto** 
+
+- Descripción:  Verifica que el sistema permita a los administradores eliminar un producto del catálogo, independientemente del producto que se elimine.
+- Requerimiento: RF4 
+- Precondición:  ~~El  administrador  debe  estar  logueado  en  el  sistema  con  permisos  de administración de productos.~~
+- Entradas: 
+  - Selección del producto a eliminar (debe existir en el catálogo) 
+- Salidas: “Producto eliminado correctamente”
+- Resultados  esperados:  El  producto  se  elimina  correctamente  de  la  base  de  datos  de inventario y del catálogo de productos en línea.
+
+
+
 # Reporte de resultados
