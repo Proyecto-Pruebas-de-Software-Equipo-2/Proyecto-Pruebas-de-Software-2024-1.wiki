@@ -13,3 +13,8 @@ En el caso del desarrollo de la aplicación, los errores fueron:
   Solución: id del producto es guardado de manera local al momento de hacer por primera vez la query, en recargas siguientes se utiliza el valor de id almacenado para repetir la query 
 
 # Testing
+
+En el caso del testing, los errores fueron:
+* Problema: Fallar en la identificación de los elementos a ser clickeados para automatizar el ingreso de datos.
+  
+  Solución: Usar las clases o buscar los elementos por texto en lugar de tipo.
