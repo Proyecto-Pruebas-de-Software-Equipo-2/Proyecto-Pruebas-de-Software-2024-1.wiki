@@ -19,37 +19,6 @@
 Es importante destacar que cuando una prueba falla en Cypress y se realizan modificaciones en el código relevante, Cypress automáticamente vuelve a ejecutar la prueba actualizada. Esto significa que podemos verificar fácilmente si las correcciones implementadas han solucionado el problema al observar si la prueba pasa exitosamente en la siguiente ejecución
 
 # Casos de prueba
-### Caso de prueba 1: Permitir a un administrador añadir un producto del inventario
-- **Descripción:** Verificar que un administrador pueda agregar un nuevo producto al inventario correctamente.
-- **Requerimiento:** 
-- **Pasos a seguir:**
-  1. Ingresar a la página de listado de productos.
-  2. Hacer clic en el botón "Crear Producto".
-  3. Completar el formulario con los detalles del producto (nombre, talla, descripción, color, categoría, tipo, precio y stock).
-  4. Enviar el formulario.
-- **Resultado esperado:** Se debe mostrar un mensaje de éxito indicando que el producto fue creado exitosamente y recargar los productos con el último agregado siendo mostrado.
-- **Salida esperada:** "Producto creado exitosamente".
-
-### Caso de prueba 2: Permitir a un administrador editar un producto del inventario
-- **Descripción:** Verificar que un administrador pueda editar un producto del inventario correctamente.
-- **Requerimiento:** 
-- **Pasos a seguir:**
-  1. Ingresar a la página de listado de productos.
-  2. Hacer clic en el enlace de "Editar" de algún producto de la lista.
-  3. Modificar los detalles del producto (nombre, talla, descripción, color, categoría, tipo, precio y stock).
-  4. Guardar los cambios.
-- **Resultado esperado:** Se debe mostrar un mensaje de éxito indicando que el producto fue editado exitosamente y luego recargar la página.
-- **Salida esperada:** "Producto editado exitosamente".
-
-### Caso de prueba 3: Permitir a un administrador borrar un producto del inventario
-- **Descripción:** Verificar que un administrador pueda eliminar un producto del inventario correctamente.
-- **Requerimiento:** 
-- **Pasos a seguir:**
-  1. Ingresar a la página de listado de productos.
-  2. Hacer clic en el botón de "Eliminar producto" de algún producto de la lista.
-  3. ~~Confirmar la eliminación~~ (falta agregar esta lógica todavía).
-- **Resultado esperado:** Se debe mostrar un mensaje de éxito indicando que el producto fue eliminado exitosamente.
-- **Salida esperada:** "Producto eliminado exitosamente".
 
 En esta oportunidad los casos de prueba que alcanzaron a ser probados fueron los siguientes: 
 
@@ -58,6 +27,11 @@ En esta oportunidad los casos de prueba que alcanzaron a ser probados fueron los
 - Descripción: Verifica que el sistema permita a los administradores agregar un nuevo producto al catálogo, independientemente de las características específicas del producto.
 - Requerimiento: RF4 
 - Precondición:  ~~El  administrador  debe  estar  logueado  en  el  sistema  con  permisos  de administración de productos~~.
+- **Pasos a seguir:**
+  1. Ingresar a la página de listado de productos.
+  2. Hacer clic en el botón "Crear Producto".
+  3. Completar el formulario con los detalles del producto (nombre, talla, descripción, color, categoría, tipo, precio y stock).
+  4. Enviar el formulario.
 - Entradas: 
   - Nombre del producto: (debe ser un nombre válido y descriptivo del producto)
   - Descripción del producto: (debe ser una descripción clara y completa del producto)
@@ -74,7 +48,12 @@ En esta oportunidad los casos de prueba que alcanzaron a ser probados fueron los
 
 - Descripción: Verifica que el sistema permita a los administradores editar la información de un producto existente en el catálogo, independientemente de las modificaciones que se realicen.
 - Requerimiento: RF4 
-- Precondición:  El  administrador  debe  estar  logueado  en  el  sistema  con  permisos  de administración de productos 
+- Precondición:  ~~El  administrador  debe  estar  logueado  en  el  sistema  con  permisos  de administración de productos~~
+- **Pasos a seguir:**
+  1. Ingresar a la página de listado de productos.
+  2. Hacer clic en el enlace de "Editar" de algún producto de la lista.
+  3. Modificar los detalles del producto (nombre, talla, descripción, color, categoría, tipo, precio y stock).
+  4. Guardar los cambios.
 - Entradas: 
   - Nombre del producto: (se puede modificar el nombre del producto)
   - Descripción del producto: (se puede modificar la descripción del producto)
@@ -91,6 +70,10 @@ En esta oportunidad los casos de prueba que alcanzaron a ser probados fueron los
 - Descripción:  Verifica que el sistema permita a los administradores eliminar un producto del catálogo, independientemente del producto que se elimine.
 - Requerimiento: RF4 
 - Precondición:  ~~El  administrador  debe  estar  logueado  en  el  sistema  con  permisos  de administración de productos.~~
+- **Pasos a seguir:**
+  1. Ingresar a la página de listado de productos.
+  2. Hacer clic en el botón de "Eliminar producto" de algún producto de la lista.
+  3. ~~Confirmar la eliminación~~ (falta agregar esta lógica todavía).
 - Entradas: 
   - Selección del producto a eliminar (debe existir en el catálogo) 
 - Salidas: “Producto eliminado correctamente”
