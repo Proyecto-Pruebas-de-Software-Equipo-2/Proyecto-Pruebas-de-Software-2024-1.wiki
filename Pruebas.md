@@ -1,5 +1,21 @@
 # Estrategia de Pruebas utilizadas
-
+*  **Validación de la API con Postman:** Al inicio del proyecto, realizamos pruebas exhaustivas de la API utilizando Postman. Esto garantizó que nuestros puntos finales de API estuvieran funcionando según lo esperado y estableció una base sólida para las pruebas end-to-end posteriores.
+* **Pruebas End-to-End con Cypress:** Utilizamos Cypress para realizar pruebas end-to-end, simulando el flujo completo del administrador de la tienda a través de nuestra aplicación, verificando así la funcionalidad.
 # Procedimiento de Ejecución de Pruebas
+#### Pruebas de API con Postman
+1. Configuración del Entorno: Antes de ejecutar las pruebas de la API con Postman, levantar el servidor de la API correctamente.
+2. Importación de la Colección de Pruebas: Importar la colección de pruebas de Postman que contiene los escenarios de prueba diseñados previamente para la API.
+3. Ejecución de las Pruebas: Ejecutar la colección de pruebas en Postman, asegurándote de que esté apuntando al entorno correcto y utilizando los datos de prueba necesarios.
+4. Análisis de los Resultados: Revisar los resultados de las pruebas en Postman para identificar cualquier fallo o comportamiento inesperado en los puntos finales de la API.
+5. Registro de Problemas: Si se encontraron problemas durante la ejecución de las pruebas, registrar los detalles en el sistema de seguimiento de problemas para su posterior investigación y resolución.
+
+#### Pruebas End-to-End con Cypress: 
+1. Creación de las pruebas: Diseñar las pruebas en cypress y dejarlas en el directorio cypress/e2e/
+2. Configuración del Entorno: Servidor de debe estar levantado y funcionando en el puerto 3000.
+3. Ejecución de las Pruebas: Para ejecutar las pruebas se usó el comando npm run cy:open para abrir el runner de Cypress. Seleccionar las pruebas que se deseen ejecutar y observar cómo Cypress automatiza las acciones del administrador en la aplicación web, verificando su funcionamiento correcto.
+4. Análisis de los Resultados: Revisar los resultados de las pruebas en Cypress para identificar cualquier problema de funcionalidad o comportamiento inesperado en la aplicación web.
+5. Registro de Problemas: Registrar las pruebas que salieron mal para su posterior investigación y resolución.
+
+Es importante destacar que cuando una prueba falla en Cypress y se realizan modificaciones en el código relevante, Cypress automáticamente vuelve a ejecutar la prueba actualizada. Esto significa que podemos verificar fácilmente si las correcciones implementadas han solucionado el problema al observar si la prueba pasa exitosamente en la siguiente ejecución
 
 # Reporte de resultados
