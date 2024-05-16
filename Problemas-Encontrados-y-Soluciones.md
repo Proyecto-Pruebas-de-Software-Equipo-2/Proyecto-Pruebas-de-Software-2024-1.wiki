@@ -17,4 +17,4 @@ En el caso del desarrollo de la aplicación, los errores fueron:
 En el caso del testing, los errores fueron:
 * Problema: Fallar en la identificación de los elementos a ser clickeados para automatizar el ingreso de datos.
   
-  Solución: Usar las clases o buscar los elementos por texto en lugar de tipo.
+  Solución: Simplificar las pruebas identificando el primer producto que encuentre, en lugar de un producto en especifico que se había diseñado para las pruebas. 
