@@ -18,7 +18,11 @@ Jenkins es un servidor de automatización de código abierto que proporciona cie
 
 ## Detalles del proyecto:
 
+Se agregaron las funcionalidades correspondientes a la lista de deseados, utilizando un cliente en especifico, ya que, no se ha implementado las sesiones de cliente, las funciones permiten ver la lista, agregar productos a la lista y eliminarlos de la lista.
+
 ## Dependencias entre la herramienta y la aplicación:
+
+
 
 ## Problemas encontrados y soluciones:
 
