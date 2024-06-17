@@ -10,6 +10,11 @@ En esta parte del proyecto, el objetivo era implementar un sistema CI/CD para la
 Comenzamos instalando Jenkins en la nube e integrando Jenkins con Slack y GitHub. Después, creamos una canalización CI/CD en Jenkins para automatizar tareas basadas en cambios en el repositorio.
 
 ## Descripción de la herramienta:
+### Jenkins:
+Jenkins es un servidor de automatización de código abierto que proporciona cientos de complementos para respaldar la creación, implementación y automatización de cualquier proyecto. En este proyecto, utilizamos Jenkins para implementar un sistema CI/CD que permita integrar cambios de código de manera continua y desplegar actualizaciones automáticamente. Instalamos Jenkins en la nube y lo configuramos para que ejecute trabajos automáticamente cada vez que se realicen cambios en el repositorio de código fuente, asegurando así un flujo de trabajo eficiente y automatizado.
+
+### Ngrok:
+Ngrok es una herramienta que proporciona acceso como servicio de API First, agregando conectividad, observabilidad y seguridad a aplicaciones en una sola línea. Ofrece acceso instantáneo a sus aplicaciones en cualquier nube, red privada o dispositivo con autenticación, equilibrio de carga y otros controles críticos. En este proyecto, utilizamos Ngrok para permitir que Jenkins, se comunique con otros servicios externos como GitHub y Slack, facilitando la integración y el flujo de trabajo continuo.
 
 ## Descripción del trabajo realizado:
 
