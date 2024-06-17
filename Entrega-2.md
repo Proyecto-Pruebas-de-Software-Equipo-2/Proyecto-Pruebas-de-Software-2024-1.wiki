@@ -29,7 +29,6 @@ Las etapas que se consideraron en el pipeline fueron las siguientes:
 5. **Ejecución de Pruebas (Run Tests)**: Esta etapa ejecuta el comando npm run cy:run dentro del directorio fashiontrend, para ejecutar las pruebas del proyecto.
 
 6. **Envío de Información de Compilación a Jira (Send Build Info to Jira)**: Esta etapa envía información de la compilación a Jira.
-Siempre:
 
 Finalmente, al terminar, ocurren las acciones post, que en este caso es mostrar el mensaje de éxito o de error, y enviar una notificación a Slack indicando el resultado del pipeline.
 
