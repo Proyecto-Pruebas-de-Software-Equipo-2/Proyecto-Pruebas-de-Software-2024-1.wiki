@@ -1,0 +1,20 @@
+En esta parte del proyecto, el objetivo era implementar un sistema CI/CD para la aplicación construida en la entrega 1. Para esto, íbamos a incluir dos nuevos requisitos funcionales y abordar cualquier problema pendiente de la primera presentación. Las dos nuevas funcionalidades que decidimos agregar fueron:
+
+1. **Yo como cliente quiero poder seleccionar categorías para encontrar productos de interés.**
+   - **Criterios de aceptación**: Dado que el cliente ingresa a la plataforma, cuando seleccione la “barra de búsqueda“, entonces se le permite ingresar categorías preferidas, y los productos que cumplen las categorías van a ser mostrados.
+
+2. **Yo como cliente quiero poder hacer una lista con productos deseados para volver a productos que el cliente le gusta en este momento, en el futuro.**
+   - **Criterios de aceptación**: Dado que el cliente ingresa a la plataforma, cuando seleccione la “barra de búsqueda“, entonces se le permite agregar un producto a una lista de deseados, y encontrar este producto mostrado en la lista en un momento más tarde.
+
+## Procedimientos:
+Comenzamos instalando Jenkins en la nube e integrando Jenkins con Slack y GitHub. Después, creamos una canalización CI/CD en Jenkins para automatizar tareas basadas en cambios en el repositorio.
+
+## Descripción de la herramienta:
+
+## Descripción del trabajo realizado:
+
+## Detalles del proyecto:
+
+## Dependencias entre la herramienta y la aplicación:
+
+## Problemas encontrados y soluciones:
