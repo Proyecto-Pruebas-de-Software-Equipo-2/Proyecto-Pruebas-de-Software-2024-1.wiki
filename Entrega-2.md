@@ -18,3 +18,7 @@ Comenzamos instalando Jenkins en la nube e integrando Jenkins con Slack y GitHub
 ## Dependencias entre la herramienta y la aplicación:
 
 ## Problemas encontrados y soluciones:
+
+Al integrar Jenkins con **Github**, el problema que se tuvo al inicio fue que al configurar webhooks en GitHub no se estaba colocando la dirección correcta para conectarlo con el trabajo en Jenkins, sin embargo luego de que se identificó que el error era por eso se pudo resolver fácilmente. 
+
+Por otro lado, al integrar con **Slack**, el problema que hubo fue que inicialmente se habia agregado Jenkins como aplicación directamente, y no funcionó. Sin embargo, leyendo la documentación pudimos notar que había que crear una nueva App en Slack y agregarla al workplace.
