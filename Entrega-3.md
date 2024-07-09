@@ -19,3 +19,5 @@ Por otro lado, utilizamos Jenkins para implementar un sistema CI/CD que permita 
 * Problema: No se entendía porque utilizar Selenium si ya se utilizaba Cypress para pruebas automatizadas
 
   Solución: Lectura de documentación para comprender que Selenium permite realizar las pruebas automatizadas en distintos navegadores.
+
+* Problema: No se logró encontrar el problema que quedó pendiente de las pruebas de Cypress, el selector no encuentra el elemento
